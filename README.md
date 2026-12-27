@@ -4,7 +4,7 @@ Part Patch Utils is a Kerbal Space Program modding utility which uses Module Man
 
 ## Dependencies
 
-- [ModuleManager (4.2.3)](https://github.com/sarbian/ModuleManager)
+- [ModuleManager (4.4.1)](https://github.com/sarbian/ModuleManager)
 
 ## License
 
