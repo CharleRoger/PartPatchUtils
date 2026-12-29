@@ -1,3 +1,5 @@
+# 1.2.0
+- Added probe part tagging.
 # 1.1.0
 - Moved patch ordering much earlier (mostly `000_PartPatchUtils`).
 - Added `ppuTankMassFactor` which multiplies the computed tank mass (runs at `001_PartPatchUtils`).
